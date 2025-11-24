@@ -1,66 +1,34 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="row justify-content-center">
+      <div className="col-md-8">
+        <div className="card shadow-sm">
+          <div className="card-body">
+            <h1 className="card-title mb-3">Quiz Frontend – Book ReadList</h1>
+            <p className="mb-1">
+              <strong>Nama:</strong> Ellen Elvira
+            </p>
+            <p className="mb-3">
+              <strong>NIM:</strong> 535240023
+            </p>
+            <p className="mb-4">
+              Topik project ini adalah <strong>Book ReadList</strong>, yaitu web
+              aplikasi sederhana untuk menyimpan daftar Book Reading List yang ingin ditonton,
+              lengkap dengan tahun rilis, genre, dan catatan singkat.
+            </p>
+            <div className="d-flex gap-2">
+              <Link href="/Books" className="btn btn-primary">
+                Kelola Book ReadList
+              </Link>
+              <Link href="/explore" className="btn btn-outline-secondary">
+                Explore Books (API Eksternal)
+              </Link>
+            </div>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </div>
     </div>
   );
 }

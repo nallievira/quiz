@@ -6,10 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:generate": "prisma generate"
   },
   "dependencies": {
+    "@prisma/client": "^6.0.0",
+    "bootstrap": "^5.3.3",
     "next": "16.0.3",
+    "prisma": "^6.0.0",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
